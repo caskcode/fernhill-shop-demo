@@ -1,0 +1,7 @@
+{
+    "name": "fernhill-shop",
+    "version": "0.0.0",
+    "private": true,
+    "description": "Fernhill's checkout and payment-provider webhooks: a stand-in for a demo, which doesn't build or run on its own.",
+    "type": "module"
+}
